@@ -1,101 +1,49 @@
-<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>SDR Souza Construções — Administradoras de São Vicente</title>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>SDR Souza Construções — Administradoras de São Vicente</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,Arial;background:#fff8ec;color:#2b1414}
-header{background:linear-gradient(135deg,#5c1014,#8a1c22);color:#fff;padding:24px 18px}h1{margin:4px 0;font-size:28px}.sub{color:#ffd84d;font-weight:800;letter-spacing:1px}
-main{max-width:1040px;margin:auto;padding:16px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px;margin:14px 0}
-.stat{background:#fff;border:2px solid #5c1014;border-radius:14px;padding:12px}.stat b{font-size:25px;display:block}.stat.hot{border-color:#f2b705;background:#fff3c4}
-.panel{background:#fff;border-radius:16px;padding:16px;margin:14px 0;box-shadow:0 3px 14px #0002}.panel h2{margin-top:0}
-input,select,textarea{width:100%;padding:12px;border:1px solid #d8b4b4;border-radius:10px;font-size:16px;background:#fff}
-.tools{display:grid;grid-template-columns:1fr 210px 190px;gap:10px}@media(max-width:700px){.tools{grid-template-columns:1fr}}
+header{background:#5c1014;color:#fff;padding:22px 18px}h1{margin:0;font-size:26px}.sub{color:#ffd84d;font-weight:700}
+main{max-width:980px;margin:auto;padding:16px}.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:#fff;border:2px solid #5c1014;border-radius:14px;padding:12px}.stat b{font-size:24px;display:block}
+input,select,textarea{width:100%;padding:12px;border:1px solid #c9a;border-radius:10px;font-size:16px;background:#fff}
+.tools{display:grid;grid-template-columns:1fr 220px;gap:10px}@media(max-width:640px){.tools{grid-template-columns:1fr}}
 .card{background:#fff;border-radius:16px;padding:16px;margin:12px 0;box-shadow:0 3px 14px #0002;border-left:8px solid #f2b705}
-.card h2{margin:0 0 6px;font-size:20px}.muted{color:#6b5555}.warn{color:#9a3412;font-weight:700}.ok{color:#15803d;font-weight:700}
-.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.btn{display:inline-block;background:#5c1014;color:#fff;text-decoration:none;border:0;border-radius:10px;padding:10px 14px;cursor:pointer;font-weight:700;font-size:15px}
-.btn.alt{background:#f2b705;color:#2b1414}.btn.ghost{background:#f3e2e2;color:#5c1014}.status{font-weight:800;color:#5c1014}
-.badge{display:inline-block;background:#f3e2e2;border-radius:999px;padding:3px 10px;font-size:13px;font-weight:700;margin:2px}
-.badge.hot{background:#ffd84d}.badge.late{background:#fecaca}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}@media(max-width:700px){.grid2{grid-template-columns:1fr}}
-small{color:#6b5555}.hist{font-size:14px;background:#fff8ec;border-radius:10px;padding:10px;margin-top:8px;white-space:pre-line}
-@media print{.tools,.row,header p{display:none}}
+.card h2{margin:0 0 6px;font-size:20px}.muted{color:#6b5555}.warn{color:#9a3412;font-weight:700}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.btn{display:inline-block;background:#5c1014;color:#fff;text-decoration:none;border:0;border-radius:10px;padding:10px 14px;cursor:pointer;font-weight:700}
+.btn.alt{background:#f2b705;color:#2b1414}.status{font-weight:800;color:#5c1014}
 </style></head><body>
-<header><div class="sub">SOUZA CONSTRUÇÕES • SDR</div><h1>Administradoras de São Vicente</h1>
-<p>Parceria 2027 • Vistoria gratuita com relatório fotográfico • Parcelamento sem entrada • WhatsApp (11) 93045-9320</p></header>
-<main>
-<div class="stats" id="stats"></div>
-<section class="panel"><h2>Agenda de retornos</h2><div id="agenda">Nenhum retorno marcado ainda.</div></section>
-<section class="panel"><h2>Funil de prospecção</h2><div id="funil"></div>
-<div class="row"><button class="btn alt" onclick="exportarBackup()">Exportar backup</button>
-<label class="btn ghost">Importar backup<input type="file" accept=".json" hidden onchange="importarBackup(event)"></label>
-<button class="btn ghost" onclick="exportarCSV()">Exportar planilha CSV</button>
-<button class="btn ghost" onclick="window.print()">Imprimir</button></div></section>
-<div class="tools"><input id="busca" placeholder="Buscar administradora, e-mail, bairro...">
-<select id="filtro"></select><select id="ordem"><option value="prioridade">Ordenar: prioridade</option><option value="nome">Ordenar: nome</option><option value="retorno">Ordenar: retorno</option></select></div>
-<div id="lista"></div>
-<section class="panel"><h2>Adicionar administradora</h2><div class="grid2">
-<input id="nNome" placeholder="Nome da administradora"><input id="nEmail" placeholder="E-mail">
-<input id="nTel" placeholder="Telefone"><input id="nWhats" placeholder="WhatsApp só números com DDD">
-<input id="nEnd" placeholder="Endereço" style="grid-column:1/-1"></div>
-<div class="row"><button class="btn" onclick="adicionar()">Adicionar</button></div></section>
-</main>
+<header><div class="sub">SOUZA CONSTRUÇÕES</div><h1>SDR — Administradoras de São Vicente</h1><p>Vistoria gratuita com relatório fotográfico • Parcelamento sem entrada</p></header>
+<main><div class="stats" id="stats"></div>
+<div class="tools"><input id="busca" placeholder="Buscar administradora..."><select id="filtro"></select></div>
+<div class="row"><button class="btn alt" onclick="exportar()">Exportar backup</button><label class="btn alt" style="cursor:pointer">Importar backup<input type="file" accept="application/json" hidden onchange="importar(this)"></label></div>
+<p class="muted">Status e notas ficam salvos só neste navegador. Use o backup para passar do celular para o PC sem perder nada.</p>
+<div id="lista"></div></main>
 <script>
-const BASE=[["Iconecta Gestão Condominial", "contato@iconectaadm.com.br", "(13) 3304-8611", "13997318704", "Rua Frei Gaspar, 739 Sala 401B, Centro", ""], ["São Vi Administração", "saoviadm@uol.com.br", "(13) 3469-3904", "", "Av. Presidente Wilson, 1473 Sala 81, Centro", ""], ["Marx Plena", "atendimento@marxplena.com.br", "(13) 3466-8002", "13997772202", "Rua Benjamin Constant, 61 Sala 2601, Centro", ""], ["Royalle", "royalle@royalle.com.br", "(13) 3569-4315", "", "Rua do Colégio, 233, Centro", ""], ["RCM", "condominio@rcmcondominios.com.br", "(13) 3579-1500", "", "Av. Presidente Wilson, 294, Centro/Itararé", ""], ["ORBAN filial São Vicente", "orbanlitoral@orbanlitoral.com.br", "(13) 3467-6111", "", "Av. Presidente Wilson, 89, Centro", ""], ["Exata", "exata@exataadmcondominios.com.br", "(13) 3466-2074", "", "Rua Martim Afonso, 251 Sala 21/24, Centro", ""], ["Rebellatto", "contato@rebellatto.com.br", "(13) 4042-3672", "13997672394", "Rua Benjamin Constant, 61 Sala 504, Centro", ""], ["FSantos", "faleconosco@fsantosadm.com.br", "(13) 3467-8159", "", "Rua Frei Gaspar, 1721, Parque São Vicente", "E-mail não verificado"], ["SAS", "sas@pgnet.com.br", "(13) 3466-5435", "", "Rua Jacob Emmerich, 365, Centro", "E-mail não verificado"], ["CL Administração", "cladministracao@bol.com.br", "(13) 3466-3311", "", "Rua Onze de Junho, 96 Conj. 10/11", "E-mail não verificado"], ["Tamers", "", "(13) 3467-9347", "13982139510", "Rua Benjamin Constant, 61 Sala 209, Centro", "Sem e-mail público"], ["Ruas Administração", "", "(13) 3468-4976", "", "Rua Freitas Guimarães, 264", "Sem e-mail público"], ["1% Administração", "", "", "13996627036", "Rua Benjamin Constant, 61, Centro", "Sem e-mail público"], ["Virtude", "", "", "", "", "Instagram @virtude.administracao"], ["Renove Gestão", "", "", "13981520248", "Rua Princesa Isabel, 73 Apt. 63, Itararé", "Sem e-mail público"], ["Mocarpe", "", "(13) 3219-2534", "", "Rua XV de Novembro, 260 Conj. 12, Centro", "Sem e-mail público"], ["Pacífico e Silva / Atenas", "", "(13) 3466-4248", "", "Rua XV de Novembro, 260 Sala 21-A, Centro", "Sem e-mail público"], ["T.C.A. Administração", "", "(13) 3469-9020", "", "Rua Frei Gaspar, 739 Sala 306, Centro", "Sem e-mail público"], ["Omega Assessoria", "", "(13) 3469-9296", "", "Av. Prefeito José Monteiro, 183 Altos, Jardim Independência", "Sem e-mail público"], ["Carlos Enzo Amorim", "", "(13) 3227-3234", "", "Rua Jacob Emerick, 359, Centro", "Situação não verificada"]];
+const EMPRESAS=[["Iconecta Gestão Condominial", "contato@iconectaadm.com.br", "(13) 3304-8611", "13997318704", "Rua Frei Gaspar, 739 Sala 401B, Centro", ""], ["São Vi Administração", "saoviadm@uol.com.br", "(13) 3469-3904", "", "Av. Presidente Wilson, 1473 Sala 81, Centro", ""], ["Marx Plena", "atendimento@marxplena.com.br", "(13) 3466-8002", "13997772202", "Rua Benjamin Constant, 61 Sala 2601, Centro", ""], ["Royalle", "royalle@royalle.com.br", "(13) 3569-4315", "", "Rua do Colégio, 233, Centro", ""], ["RCM", "condominio@rcmcondominios.com.br", "(13) 3579-1500", "", "Av. Presidente Wilson, 294, Centro/Itararé", ""], ["ORBAN filial São Vicente", "orbanlitoral@orbanlitoral.com.br", "(13) 3467-6111", "", "Av. Presidente Wilson, 89, Centro", ""], ["Exata", "exata@exataadmcondominios.com.br", "(13) 3466-2074", "", "Rua Martim Afonso, 251 Sala 21/24, Centro", ""], ["Rebellatto", "contato@rebellatto.com.br", "(13) 4042-3672", "13997672394", "Rua Benjamin Constant, 61 Sala 504, Centro", ""], ["FSantos", "faleconosco@fsantosadm.com.br", "(13) 3467-8159", "", "Rua Frei Gaspar, 1721, Parque São Vicente", "E-mail não verificado"], ["SAS", "sas@pgnet.com.br", "(13) 3466-5435", "", "Rua Jacob Emmerich, 365, Centro", "E-mail não verificado"], ["CL Administração", "cladministracao@bol.com.br", "(13) 3466-3311", "", "Rua Onze de Junho, 96 Conj. 10/11", "E-mail não verificado"], ["Tamers", "", "(13) 3467-9347", "13982139510", "Rua Benjamin Constant, 61 Sala 209, Centro", "Sem e-mail público"], ["Ruas Administração", "", "(13) 3468-4976", "", "Rua Freitas Guimarães, 264", "Sem e-mail público"], ["1% Administração", "", "", "13996627036", "Rua Benjamin Constant, 61, Centro", "Sem e-mail público"], ["Virtude", "", "", "", "", "Instagram @virtude.administracao"], ["Renove Gestão", "", "", "13981520248", "Rua Princesa Isabel, 73 Apt. 63, Itararé", "Sem e-mail público"], ["Mocarpe", "", "(13) 3219-2534", "", "Rua XV de Novembro, 260 Conj. 12, Centro", "Sem e-mail público"], ["Pacífico e Silva / Atenas", "", "(13) 3466-4248", "", "Rua XV de Novembro, 260 Sala 21-A, Centro", "Sem e-mail público"], ["T.C.A. Administração", "", "(13) 3469-9020", "", "Rua Frei Gaspar, 739 Sala 306, Centro", "Sem e-mail público"], ["Omega Assessoria", "", "(13) 3469-9296", "", "Av. Prefeito José Monteiro, 183 Altos, Jardim Independência", "Sem e-mail público"], ["Carlos Enzo Amorim", "", "(13) 3227-3234", "", "Rua Jacob Emerick, 359, Centro", "Situação não verificada"]];
 const STATUS=["A abordar","Já entrei em contato","Não respondeu","Respondeu","Reunião marcada","Proposta enviada","Fechou parceria","Não fechou","Sem interesse"];
-let extras=JSON.parse(localStorage.getItem("sdr-souza-extras")||"[]");
 let estado=JSON.parse(localStorage.getItem("sdr-souza")||"{}");
-const empresas=()=>BASE.concat(extras);
 const filtro=document.getElementById("filtro");filtro.innerHTML='<option value="">Todos os status</option>'+STATUS.map(s=>`<option>${s}</option>`).join("");
-const st=n=>estado[n]||{status:"A abordar",nota:"",contato:"",retorno:"",hist:[]};
-function salvar(){localStorage.setItem("sdr-souza",JSON.stringify(estado));localStorage.setItem("sdr-souza-extras",JSON.stringify(extras))}
-function prioridade(e){let p=0;if(e[1]&&!e[5].includes("não verificado"))p+=3;if(e[3])p+=2;if(e[1])p+=1;return p}
-function msg(nome){return `Olá, equipe ${nome}, sou o Nicolas, responsável comercial da Souza Construções. Quero propor uma parceria para 2027: vistoria gratuita com relatório fotográfico em um condomínio de vocês, e parcelamento sem entrada, cabendo no orçamento do prédio. Quer agendar a primeira vistoria? WhatsApp (11) 93045-9320.`}
-function msgRetorno(nome){return `Olá, equipe ${nome}, sou o Nicolas, da Souza Construções. Passando pra retomar: consigo fazer uma vistoria gratuita com relatório fotográfico em um condomínio de vocês, sem compromisso. Qual dia fica bom pra vocês?`}
-function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;")}
+function salvar(){localStorage.setItem("sdr-souza",JSON.stringify(estado))}
+function msg(nome){return encodeURIComponent(`Olá, equipe ${nome}, sou o Nicolas, responsável comercial da Souza Construções. Quero propor uma parceria para 2027: vistoria gratuita com relatório fotográfico em um condomínio de vocês, e parcelamento sem entrada, cabendo no orçamento do prédio. Quer agendar a primeira vistoria? WhatsApp (11) 93045-9320.`)}
 function render(){
- const q=document.getElementById("busca").value.toLowerCase(),f=filtro.value,ord=document.getElementById("ordem").value;
- const cont={};STATUS.forEach(s=>cont[s]=0);empresas().forEach(e=>cont[st(e[0]).status]++);
- const hoje=new Date().toLocaleDateString("pt-BR");
- const retornos=empresas().filter(e=>st(e[0]).retorno).sort((a,b)=>st(a[0]).retorno.split("/").reverse().join("")<st(b[0]).retorno.split("/").reverse().join("")?-1:1);
- const atrasados=retornos.filter(e=>st(e[0]).retorno.split("/").reverse().join("")<hoje.split("/").reverse().join(""));
- document.getElementById("stats").innerHTML=
- `<div class="stat"><b>${empresas().length}</b>administradoras</div>
-  <div class="stat"><b>${cont["A abordar"]}</b>a abordar</div>
-  <div class="stat hot"><b>${cont["Respondeu"]+cont["Reunião marcada"]+cont["Proposta enviada"]}</b>em conversa</div>
-  <div class="stat"><b>${cont["Fechou parceria"]}</b>parcerias fechadas</div>
-  <div class="stat ${atrasados.length?"hot":""}"><b>${atrasados.length}</b>retornos atrasados</div>`;
- document.getElementById("agenda").innerHTML=retornos.length?retornos.map(e=>`<p><span class="badge ${st(e[0]).retorno===hoje?"hot":atrasados.includes(e)?"late":""}">${st(e[0]).retorno}</span> <b>${esc(e[0])}</b> — ${st(e[0]).status}</p>`).join(""):"Nenhum retorno marcado ainda. Marque um contato e o retorno de 3 dias aparece aqui.";
- document.getElementById("funil").innerHTML=STATUS.map(s=>`<span class="badge">${s}: ${cont[s]}</span>`).join("");
- let lista=empresas().filter(e=>(!q||e.join(" ").toLowerCase().includes(q))&&(!f||st(e[0]).status===f));
- if(ord==="nome")lista.sort((a,b)=>a[0].localeCompare(b[0]));
- else if(ord==="retorno")lista.sort((a,b)=>(st(a[0]).retorno||"99/99/9999").split("/").reverse().join("")<(st(b[0]).retorno||"99/99/9999").split("/").reverse().join("")?-1:1);
- else lista.sort((a,b)=>prioridade(b)-prioridade(a));
- document.getElementById("lista").innerHTML=lista.map(e=>{const s=st(e[0]);const nome=e[0].replace(/'/g,"\'");
-  return `<section class="card"><h2>${esc(e[0])} ${prioridade(e)>=5?'<span class="badge hot">prioridade</span>':""}</h2>
-  <div class="muted">${esc(e[4])}</div>${e[1]?`<div>${esc(e[1])}</div>`:""}${e[2]?`<div>${esc(e[2])}</div>`:""}
-  ${e[5]?`<div class="warn">${esc(e[5])}</div>`:""}
-  <p class="status">${s.status}${s.contato?` • contato em ${s.contato}`:""}${s.retorno?` • retorno ${s.retorno}`:""}</p>
-  <select onchange="mudar('${nome}',this.value)">${STATUS.map(x=>`<option ${x===s.status?"selected":""}>${x}</option>`).join("")}</select>
-  <div class="row">${e[1]?`<a class="btn" href="mailto:${e[1]}?subject=${encodeURIComponent("Parceria 2027 — vistoria gratuita para os seus condomínios")}&body=${encodeURIComponent(msg(e[0]))}">Enviar e-mail</a>`:""}
-  ${e[3]?`<a class="btn alt" target="_blank" href="https://wa.me/55${e[3]}?text=${encodeURIComponent(msg(e[0]))}">WhatsApp</a>`:""}
-  ${e[2]?`<a class="btn alt" href="tel:+55${e[2].replace(/\D/g,"")}">Ligar</a>`:""}
-  <button class="btn ghost" onclick="copiar('${nome}',false)">Copiar mensagem</button>
-  <button class="btn ghost" onclick="copiar('${nome}',true)">Copiar retorno</button></div>
-  <p><textarea rows="2" placeholder="Nota: quem atendeu, o que falou, próximo passo..." onchange="nota('${nome}',this.value)">${esc(s.nota)}</textarea></p>
-  ${s.hist&&s.hist.length?`<div class="hist"><b>Histórico</b>\n${s.hist.map(esc).join("\n")}</div>`:""}</section>`}).join("");
+ const q=document.getElementById("busca").value.toLowerCase(),f=filtro.value;
+ const cont={};STATUS.forEach(s=>cont[s]=0);EMPRESAS.forEach(e=>cont[(estado[e[0]]||{}).status||"A abordar"]++);
+ document.getElementById("stats").innerHTML=`<div class="stat"><b>${EMPRESAS.length}</b>administradoras</div>`+STATUS.slice(0,6).map(s=>`<div class="stat"><b>${cont[s]}</b>${s}</div>`).join("");
+ document.getElementById("lista").innerHTML=EMPRESAS.filter(e=>(!q||e.join(" ").toLowerCase().includes(q))&&(!f||((estado[e[0]]||{}).status||"A abordar")===f)).map(e=>{
+  const st=estado[e[0]]||{status:"A abordar",nota:"",contato:"",retorno:""};
+  return `<section class="card"><h2>${e[0]}</h2><div class="muted">${e[4]||""}</div>
+  ${e[1]?`<div>${e[1]}</div>`:""}${e[2]?`<div>${e[2]}</div>`:""}${e[5]?`<div class="warn">${e[5]}</div>`:""}
+  <p class="status">${st.status}${st.contato?` • contato em ${st.contato}`:""}${st.retorno?` • retorno ${st.retorno}`:""}</p>
+  <select onchange="mudar('${e[0].replace(/'/g,"\'")}',this.value)">${STATUS.map(s=>`<option ${s===st.status?"selected":""}>${s}</option>`).join("")}</select>
+  <div class="row">${e[1]?`<a class="btn" href="mailto:${e[1]}?subject=${encodeURIComponent("Parceria 2027 — vistoria gratuita para os seus condomínios")}&body=${msg(e[0])}">Enviar e-mail</a>`:""}
+  ${e[3]?`<a class="btn alt" target="_blank" href="https://wa.me/55${e[3]}?text=${msg(e[0])}">WhatsApp</a>`:""}
+  ${e[2]?`<a class="btn alt" href="tel:+55${e[2].replace(/\D/g,"")}">Ligar</a>`:""}</div>
+  <p><textarea rows="2" placeholder="Nota: quem atendeu, o que falou, próximo passo..." oninput="nota('${e[0].replace(/'/g,"\'")}',this.value)">${st.nota||""}</textarea></p></section>`}).join("");
 }
-function mudar(nome,status){const hoje=new Date(),ret=new Date(Date.now()+3*864e5);const atual=st(nome);
- estado[nome]={...atual,status,contato:status==="A abordar"?"":hoje.toLocaleDateString("pt-BR"),
- retorno:["A abordar","Fechou parceria","Não fechou","Sem interesse"].includes(status)?"":ret.toLocaleDateString("pt-BR"),
- hist:[...(atual.hist||[]),`${hoje.toLocaleDateString("pt-BR")} — ${status}`]};salvar();render()}
-function nota(nome,nota){estado[nome]={...st(nome),nota};salvar()}
-async function copiar(nome,retorno){await navigator.clipboard.writeText(retorno?msgRetorno(nome):msg(nome));alert("Mensagem copiada!")}
-function adicionar(){const n=document.getElementById("nNome").value.trim();if(!n)return alert("Coloca o nome da administradora.");
- extras.push([n,document.getElementById("nEmail").value.trim(),document.getElementById("nTel").value.trim(),
- document.getElementById("nWhats").value.replace(/\D/g,""),document.getElementById("nEnd").value.trim(),""]);
- salvar();render();alert("Administradora adicionada!")}
-function baixar(nome,conteudo,tipo){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([conteudo],{type:tipo}));a.download=nome;a.click()}
-function exportarBackup(){baixar("sdr-souza-backup.json",JSON.stringify({estado,extras},null,2),"application/json")}
-async function importarBackup(ev){const dados=JSON.parse(await ev.target.files[0].text());estado=dados.estado||{};extras=dados.extras||[];salvar();render();alert("Backup importado!")}
-function exportarCSV(){const linhas=[["Administradora","E-mail","Telefone","WhatsApp","Endereço","Status","Contato","Retorno","Nota"]];
- empresas().forEach(e=>{const s=st(e[0]);linhas.push([e[0],e[1],e[2],e[3],e[4],s.status,s.contato,s.retorno,s.nota])});
- baixar("sdr-souza.csv","\ufeff"+linhas.map(l=>l.map(c=>`"${String(c||"").replace(/"/g,'""')}"`).join(";")).join("\n"),"text/csv")}
-document.getElementById("busca").oninput=render;filtro.onchange=render;document.getElementById("ordem").onchange=render;render();
+function mudar(nome,status){const hoje=new Date(),ret=new Date(Date.now()+3*864e5);
+ estado[nome]={...(estado[nome]||{}),status,contato:status==="A abordar"?"":hoje.toLocaleDateString("pt-BR"),retorno:status==="A abordar"?"":ret.toLocaleDateString("pt-BR")};salvar();render()}
+function nota(nome,nota){estado[nome]={...(estado[nome]||{status:"A abordar"}),nota};salvar()}
+function exportar(){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify(estado,null,2)],{type:"application/json"}));a.download="sdr-souza-backup.json";a.click();URL.revokeObjectURL(a.href)}
+async function importar(input){try{const dados=JSON.parse(await input.files[0].text());if(!dados||typeof dados!=="object"||Array.isArray(dados))throw new Error("inválido");estado=dados;salvar();render();alert("Backup importado.")}catch(e){alert("Não consegui importar esse arquivo.")}input.value=""}
+document.getElementById("busca").oninput=render;filtro.onchange=render;render();
 </script></body></html>
